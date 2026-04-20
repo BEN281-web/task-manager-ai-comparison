@@ -1,8 +1,8 @@
 # Task Manager AI Comparison
 
 ## Live Deployments
-- Vibe version: https://your-link
-- Pair version: https://your-link
+- Vibe version: https://task-manager-ai-comparison-zeta.vercel.app
+- Pair version: https://task-manager-ai-comparison-mea4.vercel.app
 
 ## Comparison Table
 
